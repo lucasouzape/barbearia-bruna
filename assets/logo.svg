@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Logo B&amp;B Barbearia Bruna">
+  <defs>
+    <linearGradient id="cobre" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E08A4F"/>
+      <stop offset="0.5" stop-color="#C85A17"/>
+      <stop offset="1" stop-color="#8C583A"/>
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="96" fill="#1A1412"/>
+  <circle cx="100" cy="100" r="88" fill="none" stroke="url(#cobre)" stroke-width="3"/>
+  <circle cx="100" cy="100" r="80" fill="none" stroke="#8C583A" stroke-width="1" stroke-dasharray="2 4"/>
+  <text x="100" y="58" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" letter-spacing="4" fill="#F4EFEA">BARBEARIA</text>
+  <text x="100" y="125" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="60" font-weight="700" fill="url(#cobre)">B<tspan font-size="40" font-style="italic" dy="-4" fill="#F4EFEA">&amp;</tspan><tspan dy="4">B</tspan></text>
+  <line x1="55" y1="140" x2="145" y2="140" stroke="#8C583A" stroke-width="1.5"/>
+  <text x="100" y="160" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" letter-spacing="5" fill="#F4EFEA">BRUNA</text>
+</svg>

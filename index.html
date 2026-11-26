@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barbearia Bruna | B&amp;B</title>
+  <meta name="description" content="Barbearia Bruna (B&B) – cortes, barba e cuidados masculinos. Agende pelo WhatsApp.">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <!-- Aplica o tema salvo antes de pintar a página (evita "piscar") -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("tema");
+        if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Ícone do WhatsApp reutilizável -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="icon-whatsapp" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.05-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.56.93.95-3.47-.22-.36A9.4 9.4 0 0 1 2.63 12C2.63 6.8 6.86 2.57 12.06 2.57c2.52 0 4.88.98 6.66 2.76a9.35 9.35 0 0 1 2.76 6.66c0 5.2-4.23 9.43-9.43 9.43m8.02-17.45A11.27 11.27 0 0 0 12.05.72C5.8.72.72 5.8.72 12.04c0 2 .52 3.94 1.51 5.65L.62 23.28l5.73-1.5a11.3 11.3 0 0 0 5.7 1.45h.01c6.24 0 11.33-5.08 11.33-11.33 0-3.02-1.18-5.87-3.32-8.01"/>
+    </symbol>
+  </svg>
+
+  <!-- Cabeçalho -->
+  <header class="header" id="topo">
+    <div class="container header__inner">
+      <a href="#topo" class="brand">
+        <img src="assets/logo.svg" alt="Logo B&B" class="brand__logo">
+        <span class="brand__name">Barbearia <strong>Bruna</strong></span>
+      </a>
+
+      <div class="header__actions">
+        <button class="theme-toggle" type="button" aria-label="Alternar modo claro/escuro" title="Alternar modo claro/escuro">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></g></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+      <nav class="nav">
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+        <a href="#" class="btn btn--small js-whatsapp">Agendar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__content">
+        <img src="assets/logo.svg" alt="Logo B&B Barbearia Bruna" class="hero__logo">
+        <h1>Barbearia <span>Bruna</span></h1>
+        <p>Tradição, navalha afiada e aquele cuidado de verdade. Seu horário, seu estilo.</p>
+        <div class="hero__actions">
+          <a href="#" class="btn js-whatsapp">Agendar pelo WhatsApp</a>
+          <a href="#servicos" class="btn btn--outline">Ver serviços</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Serviços -->
+    <section class="services" id="servicos">
+      <div class="container">
+        <h2 class="section-title">Serviços &amp; Valores</h2>
+        <p class="section-subtitle">Escolha o serviço e agende direto pelo WhatsApp</p>
+
+        <div class="tabs" role="tablist" aria-label="Categorias de serviços"></div>
+        <div class="services__grid" id="services-grid" role="tabpanel"></div>
+      </div>
+    </section>
+
+    <!-- Sobre -->
+    <section class="about" id="sobre">
+      <div class="container about__grid">
+        <div class="about__text">
+          <h2 class="section-title section-title--left">Sobre a B&amp;B</h2>
+          <p>Na Barbearia Bruna você encontra um ambiente acolhedor, com cara de barbearia raiz, profissionais experientes e atendimento com hora marcada — sem espera.</p>
+          <ul class="about__list">
+            <li><span>✂</span> Profissionais experientes</li>
+            <li><span>☕</span> Ambiente confortável</li>
+            <li><span>📅</span> Atendimento com horário marcado</li>
+            <li><span>★</span> Produtos de qualidade</li>
+          </ul>
+        </div>
+        <div class="about__hours">
+          <h3>Horário de funcionamento</h3>
+          <ul>
+            <li><span>Domingo e Segunda</span><span class="closed">Fechado</span></li>
+            <li><span>Terça a Sexta</span><span>09:00 – 20:00</span></li>
+            <li><span>Sábado</span><span>09:00 – 18:00</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="contact" id="contato">
+      <div class="container contact__inner">
+        <h2 class="section-title">Agende seu horário</h2>
+        <p class="section-subtitle">Fale com a gente pelo WhatsApp: <strong>(27) 99514-3623</strong></p>
+        <a href="#" class="btn btn--large js-whatsapp">
+          <svg width="22" height="22" aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+          Agendar agora
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="ano"></span> Barbearia Bruna · B&amp;B. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante -->
+  <a href="#" class="whatsapp-float js-whatsapp" aria-label="Agendar pelo WhatsApp">
+    <svg width="30" height="30" aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+  </a>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
